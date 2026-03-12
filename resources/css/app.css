@@ -1,0 +1,15 @@
+@import '@fontsource/dm-serif-display';
+@import '@fontsource/dm-mono/300.css';
+@import '@fontsource/dm-mono/400.css';
+@import '@fontsource/dm-mono/500.css';
+
+@import 'tailwindcss';
+
+@theme {
+    --color-primary:       #4b7c3b;
+    --color-primary-dark:  #3a6130;
+    --color-primary-light: #deebd8;
+
+    --font-serif: 'DM Serif Display', serif;
+    --font-mono:  'DM Mono', monospace;
+}
